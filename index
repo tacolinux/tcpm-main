@@ -76,6 +76,9 @@ usbutils|usbutils/usbutils-017.tcpm|017
 vim|vim/vim-9.1.tcpm|9.1
 wget|wget/wget-1.21.tcpm|1.21
 whois|whois/whois-5.5.tcpm|5.5
+xfce|xfce/xfce-4.18.tcpm|4.18
+xfce-apps|xfce-apps/xfce-apps-4.18.tcpm|4.18
+xfce-plugins|xfce-plugins/xfce-plugins-4.18.tcpm|4.18
 xmonad|xmonad/xmonad-0.17.tcpm|0.17
 xz|xz/xz-5.6.tcpm|5.6
 zip|zip/zip-3.0.tcpm|3.0
